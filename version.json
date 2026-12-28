@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "versionName": "1.1",
- "notes": "The app is now called YearGrid. Your days stay.",
- "apk": "https://raw.githubusercontent.com/SouMOdCodedamn/satisfied-days-releases/main/builds/yeargrid-1.1.apk",
- "sha256": "4630fccb0a80858c682e94e6bf67109b7a4c9aa4a9688e0cf719107413dc47ee"
+ "versionCode": 4,
+ "versionName": "1.2",
+ "notes": "Day 1 is now 1 January. A fresh board starts each new year.",
+ "apk": "https://raw.githubusercontent.com/SouMOdCodedamn/satisfied-days-releases/main/builds/yeargrid-1.2.apk",
+ "sha256": "e375fb3279912479a741cbcfd2332a3d61bce9c31a80a88400478e1030bab1d1"
 }

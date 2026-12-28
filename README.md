@@ -1,6 +1,6 @@
 # YearGrid: downloads
 
-A year of 365 dots on your Android lock screen. Each evening at 9 pm it asks whether you were satisfied with the day.
+A year of dots on your Android lock screen, from 1 January. Each evening at 9 pm it asks whether you were satisfied with the day.
 
 - **Android 9 or later:** [download yeargrid.apk](https://github.com/SouMOdCodedamn/satisfied-days-releases/raw/main/yeargrid.apk). After that, new versions are offered inside the app.
 
