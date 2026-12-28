@@ -1,0 +1,7 @@
+{
+ "versionCode": 2,
+ "versionName": "1.0.1",
+ "notes": "Updates now come straight from the app's own GitHub page.",
+ "apk": "https://raw.githubusercontent.com/SouMOdCodedamn/satisfied-days-releases/main/builds/satisfied-days-1.0.1.apk",
+ "sha256": "9ac58671d20ab066f2131b30b11a2d33753fe6772abe5c983c196cf128902129"
+}

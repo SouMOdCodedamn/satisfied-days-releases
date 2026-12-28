@@ -2,7 +2,7 @@
 
 A year of 365 dots on your Android lock screen. Each evening at 9 pm it asks whether you were satisfied with the day.
 
-- **Android 9 or later:** [download satisfied-days.apk](https://github.com/SouMOdCodedamn/satisfied-days-releases/releases/latest/download/satisfied-days.apk). After that, new versions are offered inside the app.
+- **Android 9 or later:** [download satisfied-days.apk](https://github.com/SouMOdCodedamn/satisfied-days-releases/raw/main/satisfied-days.apk). After that, new versions are offered inside the app.
 
 ## Install
 
@@ -12,4 +12,4 @@ A year of 365 dots on your Android lock screen. Each evening at 9 pm it asks whe
 
 Your days and app usage stay on your phone. The app goes online only to look for updates here.
 
-This repository only holds the published builds. Each release has the APK and `version.json`, which the app reads to find updates.
+This repository only holds the published builds: `satisfied-days.apk` is the newest, `builds/` has each version, and the app reads `version.json` to find updates.
