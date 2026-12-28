@@ -1,7 +1,7 @@
 {
- "versionCode": 4,
- "versionName": "1.2",
- "notes": "Day 1 is now 1 January. A fresh board starts each new year.",
- "apk": "https://raw.githubusercontent.com/SouMOdCodedamn/satisfied-days-releases/main/builds/yeargrid-1.2.apk",
- "sha256": "e375fb3279912479a741cbcfd2332a3d61bce9c31a80a88400478e1030bab1d1"
+ "versionCode": 5,
+ "versionName": "1.3",
+ "notes": "Missed days are asked again until you answer. New: your row of days, a nudge at 8 pm, and what your satisfied days share. Tap any dot to change it.",
+ "apk": "https://raw.githubusercontent.com/SouMOdCodedamn/satisfied-days-releases/main/builds/yeargrid-1.3.apk",
+ "sha256": "bf10e041f6ede5e1c59d52e15864e8a0d8f518240aa18ef8e88d50d941ab0861"
 }
